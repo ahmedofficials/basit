@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>نحتاج الوصول للصور والفيديو للاستيراد.</string>
+  <key>NSPhotoLibraryAddUsageDescription</key>
+  <string>نحتاج حفظ الفيديو المعدل في المعرض.</string>
+</dict>
+</plist>
